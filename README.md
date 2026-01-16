@@ -165,26 +165,6 @@ os.environ['CUDA_VISIBLE_DEVICES'] = '-1'
 - Reduce `EPOCHS` to 5
 - Use pretrained model (see `model.py`)
 
-## Citation
-
-```bibtex
-@techreport{dobos2025xai,
-  author = {Dobos, Darius},
-  title = {Technical Evaluation of SHAP and LIME in Medical Image Classification},
-  institution = {Babeș-Bolyai University},
-  year = {2025}
-}
-```
-
-## License
-
-MIT License - see LICENSE file
-
-## Contact
-
-Dobos Darius - darius.dobos@student.ubbcluj.ro
-
-Project Link: https://github.com/[your-username]/xai-technical-evaluation
 
 ## Acknowledgments
 
