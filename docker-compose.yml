@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  xai-evaluation:
+    build: .
+    container_name: xai-technical-evaluation
+    volumes:
+      - ./chest_xray:/app/chest_xray:ro
+      - ./results:/app/results
+    environment:
+      - CUDA_VISIBLE_DEVICES=0
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    command: python run_all.py
